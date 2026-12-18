@@ -17,7 +17,6 @@
 </div>
 
 
-
-<div align="center">
-  <iframe width="560" height="315" src="https://youtu.be/3Uo0JAUWijM?si=VrKz6Lk815PgXv9y" frameborder="0" allowfullscreen></iframe>
-</div>
+<h1 align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=45&pause=1000&color=A277FF&center=true&vCenter=true&width=1100&lines=https://youtu.be/3Uo0JAUWijM?si=VrKz6Lk815PgXv9y;&center=false" alt="Typing SVG" /> 
+</h1>
