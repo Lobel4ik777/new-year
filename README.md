@@ -15,5 +15,5 @@
 
  <!-- cylka na youtube -->
 <h1 align="left">
-<type>"https://youtu.be/3Uo0JAUWijM?si=VrKz6Lk815PgXv9y"</type>
+<a href= "https://youtu.be/3Uo0JAUWijM?si=VrKz6Lk815PgXv9y"> link do yt </a>
 </h1>
