@@ -15,9 +15,7 @@
 </div>
 
 
-
-<div align="center" id="yt-box"></div>
+<div align="center" id="yt"></div>
 <script>
-  document.getElementById('yt-box').innerHTML = 
-    '<iframe width="560" height="315" src="https://www.you' + 'https://tube.com' + 'bed/3Uo0JAUWijM" allowfullscreen></iframe>';
+  yt.innerHTML = `<iframe width="560" height="315" src="https://${['www','youtube','com'].join('.')}/embed/3Uo0JAUWijM?autoplay=1&mute=1" allow="autoplay" allowfullscreen></iframe>`;
 </script>
